@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# OS/editor
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
